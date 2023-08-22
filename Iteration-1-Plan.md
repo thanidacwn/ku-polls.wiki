@@ -1,5 +1,5 @@
 # Goal
-
+A poll web application that allows users to select a poll question and their response at those polls. After the user submits their choice, a response is recorded, and they can view the total vote for each choice in each poll.
 
 # Feature
 1. Display a list of poll questions
