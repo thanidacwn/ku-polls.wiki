@@ -1,4 +1,4 @@
-# Requirement
+# Requirements
 
 1. Users can view a list of available polls.
 2. Users can view and modify or edit their responses at any time during the poll opening.
