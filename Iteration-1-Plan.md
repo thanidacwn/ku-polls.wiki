@@ -10,6 +10,12 @@ A poll web application that allows users to select a poll question and their re
 
 
 # Milestones
+1. Project planning
+2. Develop a web application with Django tutorial.
+3. The page should display every polls that is currently published.
+4. Users can vote and the vote count is correctly recorded.
+5. Admin can created, edit and delete polls.
+6. Iteration 1 completed.
 
 # Acceptance Criteria
 
