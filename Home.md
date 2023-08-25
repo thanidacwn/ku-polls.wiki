@@ -4,9 +4,9 @@ This is a wiki containing documentation for this KU Polls repository.
 
 ## Documents
 
-- [Vision Statement]()
-- [Requirements]()
-- [Development Plan]()
+- [Vision Statement](https://github.com/thanidacwn/ku-polls/wiki/Vision-Statement)
+- [Requirements](https://github.com/thanidacwn/ku-polls/wiki/Requirements)
+- [Development Plan](https://github.com/thanidacwn/ku-polls/wiki/Development-plan)
 
 ## Iteration Plans
 
