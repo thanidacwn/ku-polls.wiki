@@ -11,7 +11,7 @@ The KU polls has more functionality and quality of life features such as the hom
 5. Unit testing should be automated. 
 6. Put code and delicate configuration data apart. 
 7. Poll results and detail pages should be formatted better. Collapse items into columns.
-8. Add code coverage to gauge how thoroughly our code is covered by unit tests. 
+8. Redirect users to the polls index and show an error message on the index page. 
 
 ## Tasks
 1. Externalize some configurations in ```settings.py.```
@@ -26,3 +26,4 @@ The KU polls has more functionality and quality of life features such as the hom
 2. The Home button appropriately takes the user back to the page with the polls list. 
 3. Externalizing sensitive settings
 4. The layout is appealing, and the user interface is simple to use.
+5. All test should be passed.
